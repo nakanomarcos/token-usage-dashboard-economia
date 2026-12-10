@@ -115,7 +115,12 @@ Fonte: as duas pastas de skills da instalação local.
 - Transições caprichadas em troca de aba, expansão de itens, barras e números que contam até o valor — só movimento: dados e ações não mudam por causa da animação.
 - Respeitar `prefers-reduced-motion`.
 
-## 8. Regras de honestidade dos dados
+## 8. Sem rastros de IA na interface (regra dura)
+- **Nenhum recado de narrador na tela:** nada de textos do tipo "toque aqui para…", "aperte ali e acontece…", explicações de como usar, sublegendas ou textos auxiliares nos cartões. Cartão = título + números. Se precisa explicar na tela, o desenho falhou.
+- **Botões de ação conhecidos são ícone, não frase:** atualizar é a **setinha circular (↻)** clicável — nunca um botão escrito "medir de novo", "atualizar agora" ou parecido. Vale o mesmo padrão para os demais ícones universais (busca, fechar, voltar, baixar).
+- Rótulos curtos e secos; observação só quando é dado, nunca instrução.
+
+## 9. Regras de honestidade dos dados
 
 - O Muse informa uso em **% do limite**, não em tokens exatos: nunca inventar contagem de tokens nem oferecer campo de total que converta % em quantidades.
 - Dia sem medição ≠ dia de consumo zero.

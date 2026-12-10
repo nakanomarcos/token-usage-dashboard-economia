@@ -14,6 +14,7 @@ Regras importantes:
 - Configura a atualização automática diária da cota e o botão Atualizar, como está no SPEC.
 - A aba Skills é **lista compacta recolhida** (nome, resumo em até 2 linhas, estado e interruptor; detalhe só ao expandir), com o cartão **Regra dos 30 dias**.
 - Se eu quiser, configura também o **relatório semanal de um reset até o seguinte** — me pergunta dia, hora e canal antes.
+- **Sem rastros de IA na interface:** nenhum texto explicando como usar ("toque aqui para…"), nenhuma sublegenda em cartão. Atualizar é a setinha circular (↻), não botão escrito "medir de novo".
 - No final, me mostra o Space pronto com os meus dados reais já carregados da primeira leitura.
 
 ---
